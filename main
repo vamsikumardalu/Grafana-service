@@ -1,0 +1,13 @@
+#!/bin/bash
+
+SERVICE_NAME="Grafana"
+
+echo "Stopping Grafana Service..."
+
+sudo systemctl stop $SERVICE_NAME
+
+if [ $? -eq 0 ]; then
+    echo "Grafana service stopped successfully."
+else
+    echo "Failed to stop Grafana service."
+fi
